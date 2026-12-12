@@ -392,7 +392,7 @@ github.com/jhunt/go-envirotron
 # github.com/jhunt/go-table v0.0.0-20181127210244-68a841ca53dc
 ## explicit
 github.com/jhunt/go-table
-# github.com/klauspost/compress v1.20.1
+# github.com/klauspost/compress v1.20.2
 ## explicit; go 1.25
 github.com/klauspost/compress
 github.com/klauspost/compress/fse
